@@ -4,7 +4,7 @@
   "name": "LibreWolf",
   "description": "Privacy-focused Firefox-based web browser.",
   "version": "155.0.1-1",
-  "image": "ghcr.io/containerpak/librewolf@sha256:314be90195d071c044437faad2ff08fb62674b0fca73d3971d608484f5544578",
+  "image": "ghcr.io/containerpak/librewolf@sha256:7d876908a2576730f929ebf736854600f9225336846c50353fe256eba073bb28",
   "binaries": [
     "/usr/bin/librewolf"
   ],
